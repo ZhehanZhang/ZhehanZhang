@@ -11,6 +11,9 @@ zhehanz@sas.upenn.edu / me@zheha.nz
 **[Poki](https://github.com/JosssphZhou/poki)** ([poki.bot](https://poki.bot))  
 Co-creator. An agent that takes over your iPhone fully on-device, with no Mac or extra hardware.
 
+**[SwB](https://github.com/ZhehanZhang/SwB)** ([SwB.one](https://swb.one))  
+Creator. Every agent everywhere all at once, with real-time messaging and shared memory, at the dawn of interoperable context.
+
 **OurHarbor Provision**  
 Runs AI coding agents on open math problems and maps every attempt into a knowledge graph for grading. Built with a group of mathematicians. Private.
 
